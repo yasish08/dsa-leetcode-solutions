@@ -20,7 +20,7 @@ public:
                 sum=0;
             }
         }
-        ans=max(maxsum,abs(minsum));
+        ans=max(ans,max(maxsum,abs(minsum)));
         return ans;
     }
 };
