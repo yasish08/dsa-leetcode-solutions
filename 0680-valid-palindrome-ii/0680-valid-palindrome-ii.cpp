@@ -1,8 +1,6 @@
 class Solution {
 public:
-    bool check(string s,int left,int right){
-        int low=left;
-        int high=right;
+   bool check(string s,int low,int high){
         while(low<high){
             if(s[low]!=s[high]){
                 return false;
@@ -13,17 +11,17 @@ public:
         return true;
     }
     bool validPalindrome(string s) {
-        int low=0;
-        int high=s.size()-1;
-        while(low<high){
-            if(s[low]==s[high]){
-                low++;
-                high--;
-            }
-            else{
-                return check(s,low+1,high)||check(s,low,high-1);
-            }
+       int low=0;
+       int high=s.size()-1;
+       while(low<high){
+        if(s[low]==s[high]){
+            low++;
+            high--;
         }
-        return true;
+        else{
+            return check(s,low+1,high)||check(s,low,high-1);
+        }
+       } 
+       return true;
     }
 };
