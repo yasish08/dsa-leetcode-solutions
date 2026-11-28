@@ -1,34 +1,29 @@
 class Solution {
 public:
     bool check(string s,int left,int right){
-        while(left<right){
-            if(s[left]!=s[right]){
+        int low=left;
+        int high=right;
+        while(low<high){
+            if(s[low]!=s[high]){
                 return false;
-                
             }
-            left++;
-            right--;
-            
-            
+            low++;
+            high--;
         }
         return true;
-        
     }
     bool validPalindrome(string s) {
-        int left=0;
-        int right=s.size()-1;
-       while(left<right){
-        if(s[left]==s[right]){
-            left++;
-            right--;
+        int low=0;
+        int high=s.size()-1;
+        while(low<high){
+            if(s[low]==s[high]){
+                low++;
+                high--;
+            }
+            else{
+                return check(s,low+1,high)||check(s,low,high-1);
+            }
         }
-        else{
-            return check( s,left+1,right)||
-            check(s,left,right-1);
-        }
-        
-       }
-       return true;
+        return true;
     }
-    
 };
