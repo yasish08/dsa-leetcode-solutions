@@ -144,6 +144,7 @@ If you are also practicing DSA or preparing for interviews, feel free to explore
 | [0049-group-anagrams](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0049-group-anagrams) |
 | [0053-maximum-subarray](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0053-maximum-subarray) |
 | [0169-majority-element](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0169-majority-element) |
+| [0189-rotate-array](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0189-rotate-array) |
 | [0200-number-of-islands](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0200-number-of-islands) |
 | [0215-kth-largest-element-in-an-array](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0215-kth-largest-element-in-an-array) |
 | [0239-sliding-window-maximum](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0239-sliding-window-maximum) |
@@ -179,6 +180,7 @@ If you are also practicing DSA or preparing for interviews, feel free to explore
 | [0148-sort-list](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0148-sort-list) |
 | [0151-reverse-words-in-a-string](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0151-reverse-words-in-a-string) |
 | [0160-intersection-of-two-linked-lists](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0160-intersection-of-two-linked-lists) |
+| [0189-rotate-array](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0189-rotate-array) |
 | [0283-move-zeroes](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0283-move-zeroes) |
 | [0295-find-median-from-data-stream](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0295-find-median-from-data-stream) |
 | [0344-reverse-string](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0344-reverse-string) |
@@ -299,6 +301,7 @@ If you are also practicing DSA or preparing for interviews, feel free to explore
 | [0002-add-two-numbers](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0002-add-two-numbers) |
 | [0050-powx-n](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0050-powx-n) |
 | [0070-climbing-stairs](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0070-climbing-stairs) |
+| [0189-rotate-array](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0189-rotate-array) |
 | [0445-add-two-numbers-ii](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0445-add-two-numbers-ii) |
 ## Recursion
 |  |
