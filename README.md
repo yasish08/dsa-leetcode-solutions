@@ -163,6 +163,7 @@ If you are also practicing DSA or preparing for interviews, feel free to explore
 | [1019-next-greater-node-in-linked-list](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/1019-next-greater-node-in-linked-list) |
 | [1314-matrix-block-sum](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/1314-matrix-block-sum) |
 | [1749-maximum-absolute-sum-of-any-subarray](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/1749-maximum-absolute-sum-of-any-subarray) |
+| [2559-count-vowel-strings-in-ranges](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/2559-count-vowel-strings-in-ranges) |
 ## Two Pointers
 |  |
 | ------- |
@@ -216,6 +217,7 @@ If you are also practicing DSA or preparing for interviews, feel free to explore
 | [0680-valid-palindrome-ii](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0680-valid-palindrome-ii) |
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/1081-smallest-subsequence-of-distinct-characters) |
 | [1249-minimum-remove-to-make-valid-parentheses](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/1249-minimum-remove-to-make-valid-parentheses) |
+| [2559-count-vowel-strings-in-ranges](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/2559-count-vowel-strings-in-ranges) |
 ## Greedy
 |  |
 | ------- |
@@ -510,6 +512,7 @@ If you are also practicing DSA or preparing for interviews, feel free to explore
 | [0560-subarray-sum-equals-k](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0560-subarray-sum-equals-k) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0974-subarray-sums-divisible-by-k) |
 | [1314-matrix-block-sum](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/1314-matrix-block-sum) |
+| [2559-count-vowel-strings-in-ranges](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/2559-count-vowel-strings-in-ranges) |
 ## Binary Search Tree
 |  |
 | ------- |
