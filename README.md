@@ -204,6 +204,7 @@ If you are also practicing DSA or preparing for interviews, feel free to explore
 | [0125-valid-palindrome](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0125-valid-palindrome) |
 | [0151-reverse-words-in-a-string](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0151-reverse-words-in-a-string) |
 | [0242-valid-anagram](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0242-valid-anagram) |
+| [0290-word-pattern](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0290-word-pattern) |
 | [0316-remove-duplicate-letters](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0316-remove-duplicate-letters) |
 | [0344-reverse-string](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0344-reverse-string) |
 | [0383-ransom-note](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0383-ransom-note) |
@@ -250,6 +251,7 @@ If you are also practicing DSA or preparing for interviews, feel free to explore
 | [0160-intersection-of-two-linked-lists](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0160-intersection-of-two-linked-lists) |
 | [0169-majority-element](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0169-majority-element) |
 | [0242-valid-anagram](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0242-valid-anagram) |
+| [0290-word-pattern](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0290-word-pattern) |
 | [0347-top-k-frequent-elements](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0347-top-k-frequent-elements) |
 | [0383-ransom-note](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0387-first-unique-character-in-a-string) |
