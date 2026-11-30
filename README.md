@@ -162,6 +162,7 @@ If you are also practicing DSA or preparing for interviews, feel free to explore
 | [0994-rotting-oranges](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0994-rotting-oranges) |
 | [1019-next-greater-node-in-linked-list](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/1019-next-greater-node-in-linked-list) |
 | [1160-find-words-that-can-be-formed-by-characters](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/1160-find-words-that-can-be-formed-by-characters) |
+| [1200-minimum-absolute-difference](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/1200-minimum-absolute-difference) |
 | [1314-matrix-block-sum](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/1314-matrix-block-sum) |
 | [1749-maximum-absolute-sum-of-any-subarray](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/1749-maximum-absolute-sum-of-any-subarray) |
 | [2559-count-vowel-strings-in-ranges](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/2559-count-vowel-strings-in-ranges) |
@@ -376,6 +377,7 @@ If you are also practicing DSA or preparing for interviews, feel free to explore
 | [0347-top-k-frequent-elements](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0347-top-k-frequent-elements) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [0389-find-the-difference](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0389-find-the-difference) |
+| [1200-minimum-absolute-difference](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/1200-minimum-absolute-difference) |
 ## Merge Sort
 |  |
 | ------- |
