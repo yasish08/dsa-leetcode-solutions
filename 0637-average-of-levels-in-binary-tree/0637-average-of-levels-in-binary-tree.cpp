@@ -12,29 +12,34 @@
 class Solution {
 public:
     vector<double> averageOfLevels(TreeNode* root) {
-       vector<double>ans;
-       queue<TreeNode*>q;
-       if(root==NULL){
-        return ans;
-       }
-       q.push(root);
-       while(!q.empty()){
-        long long sum=0;
-        int size=q.size();
-        for(int i=0;i<size;i++){
-           TreeNode*node=q.front();
-           q.pop();
-           sum+=node->val;
-           if(node->left){
-            q.push(node->left);
-           }
-           if(node->right){
-            q.push(node->right);
-           }
+        vector<double>ans;
+        if(root==NULL){
+            return ans;
         }
-        double average=(double)sum/size;
-        ans.push_back(average);
-       } 
-       return ans;
+        queue<TreeNode*>q;
+        q.push(root);
+        while(!q.empty()){
+            vector<int>temp;
+            int size=q.size();
+            for(int i=0;i<size;i++){
+                TreeNode*node=q.front();
+                temp.push_back(node->val);
+                q.pop();
+                if(node->left!=NULL){
+                    q.push(node->left);
+                }
+                if(node->right!=NULL){
+                    q.push(node->right);
+                }
+            }
+            double sum=0;
+            double average=0;
+            for(int x:temp){
+                sum+=x;
+            }
+            average=sum/temp.size();
+            ans.push_back(average);
+        }
+        return ans;
     }
 };
