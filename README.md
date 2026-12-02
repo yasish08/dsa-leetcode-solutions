@@ -168,6 +168,7 @@ If you are also practicing DSA or preparing for interviews, feel free to explore
 | [1200-minimum-absolute-difference](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/1200-minimum-absolute-difference) |
 | [1314-matrix-block-sum](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/1314-matrix-block-sum) |
 | [1749-maximum-absolute-sum-of-any-subarray](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/1749-maximum-absolute-sum-of-any-subarray) |
+| [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
 | [2559-count-vowel-strings-in-ranges](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/2559-count-vowel-strings-in-ranges) |
 ## Two Pointers
 |  |
@@ -275,6 +276,7 @@ If you are also practicing DSA or preparing for interviews, feel free to explore
 | [0974-subarray-sums-divisible-by-k](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0974-subarray-sums-divisible-by-k) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 | [1160-find-words-that-can-be-formed-by-characters](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/1160-find-words-that-can-be-formed-by-characters) |
+| [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
 ## Sliding Window
 |  |
 | ------- |
@@ -287,6 +289,7 @@ If you are also practicing DSA or preparing for interviews, feel free to explore
 | [0438-find-all-anagrams-in-a-string](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0567-permutation-in-string](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0567-permutation-in-string) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
+| [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
 ## Stack
 |  |
 | ------- |
