@@ -17,6 +17,12 @@ public:
         if(root==p||root==q){
             return root;
         }
+        if(root->val>p->val&&root->val>q->val){
+           TreeNode*left=lowestCommonAncestor(root->left,p,q);
+        }
+        if(root->val<p->val&&root->val<q->val){
+           TreeNode*right=lowestCommonAncestor(root->right,p,q);
+        }
         TreeNode*left=lowestCommonAncestor(root->left,p,q);
         TreeNode*right=lowestCommonAncestor(root->right,p,q);
         if(left!=NULL&&right!=NULL){
