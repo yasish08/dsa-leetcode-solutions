@@ -4,26 +4,23 @@ public:
         unordered_map<char,string>mp1;
         unordered_map<string,char>mp2;
         stringstream ss(s);
-        int i=0;
         string word;
+        int i=0;
         while(ss>>word){
-           if(i>=pattern.size()){
-            return false;
-           }
-           char a=pattern[i];
-           if(mp1.find(a)!=mp1.end()){
-            if(mp1[a]!=word){
+            if(i>=pattern.size()){
                 return false;
             }
-           } 
-           if(mp2.find(word)!=mp2.end()){
-            if(mp2[word]!=a){
+            char a=pattern[i];
+            string b=word;
+            if(mp1.find(a)!=mp1.end()&&mp1[a]!=b){
                 return false;
             }
-           } 
-           mp1[a]=word;
-           mp2[word]=a;
-           i++;
+            if(mp2.find(b)!=mp2.end()&&mp2[b]!=a){
+                return false;
+            }
+            mp1[a]=b;
+            mp2[b]=a;
+            i++;
         }
         return i==pattern.size();
     }
