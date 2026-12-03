@@ -19,26 +19,31 @@ public:
 class Solution {
 public:
     Node* connect(Node* root) {
-        queue<Node*>q;
-        if(root==NULL){
-            return NULL;
-        }
-        q.push(root);
-        while(!q.empty()){
-            int size=q.size();
-            for(int i=0;i<size;i++){
-               Node*node=q.front();
-               q.pop();
-               if(i<size-1){
+      if(root==NULL){
+        return NULL;
+      }  
+      queue<Node*>q;
+      q.push(root);
+      root->next=NULL;
+      while(!q.empty()){
+        int size=q.size();
+        for(int i=0;i<size;i++){
+            Node*node=q.front();
+            q.pop();
+            if(size>1&&i!=size-1){
                 node->next=q.front();
-               }
-               if(node->left)
-               q.push(node->left);
-               if(node->right)
-               q.push(node->right);
             }
-            
+            if(i==size-1){
+                node->next=NULL;
+            }
+            if(node->left!=NULL){
+                q.push(node->left);
+            }
+            if(node->right!=NULL){
+                q.push(node->right);
+            }
         }
-        return root;
+      }
+      return root;
     }
 };
