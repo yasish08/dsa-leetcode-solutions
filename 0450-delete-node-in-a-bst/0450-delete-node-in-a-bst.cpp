@@ -16,26 +16,27 @@ public:
             return NULL;
         }
         if(root->val<key){
-            root->right= deleteNode(root->right,key);
+            root->right=deleteNode(root->right,key);
         }
         else if(root->val>key){
-            root->left= deleteNode(root->left,key);
-        } 
+            root->left=deleteNode(root->left,key);
+        }
         else{
-            if(root->left==NULL){
-                return root->right;
-            }
-            else if(root->right==NULL){
-                return root->left;
-            }
-            else{
-                TreeNode*temp=root->left;
-                while(temp->right!=NULL){
-                    temp=temp->right;
-                }
-                root->val=temp->val;
-                root->left=deleteNode(root->left,temp->val);
-            }
+        if(root->left==NULL&&root->right==NULL){
+            return NULL;
+        }
+        if(root->left==NULL){
+            return root->right;
+        }
+        if(root->right==NULL){
+            return root->left;
+        }
+        TreeNode*temp=root->right;
+        while(temp->left!=NULL){
+            temp=temp->left;
+        }
+        root->val=temp->val;
+        root->right=deleteNode(root->right,temp->val);
         }
         return root;
     }
