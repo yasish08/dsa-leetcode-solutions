@@ -11,26 +11,26 @@
  */
 class Solution {
 public:
-    void dfs(TreeNode*root,long long sum,int &cnt,int targetsum){
+   void helper(TreeNode*root,int targetSum,long long sum,int &cnt){
         if(root==NULL){
             return;
         }
         sum+=root->val;
-        if(sum==targetsum){
+        if(sum==targetSum){
             cnt++;
         }
-        dfs(root->left,sum,cnt,targetsum);
-        dfs(root->right,sum,cnt,targetsum);
+        helper(root->left,targetSum,sum,cnt);
+        helper(root->right,targetSum,sum,cnt);
     }
-    int pathSum(TreeNode* root, int targetsum) {
+    int pathSum(TreeNode* root, int targetSum) {
+        long long sum=0;
+        int cnt=0;
         if(root==NULL){
             return 0;
         }
-        int cnt=0;
-        long long sum=0;
-        dfs(root,sum,cnt,targetsum);
-        cnt+=pathSum(root->left,targetsum);
-        cnt+=pathSum(root->right,targetsum);
+        helper(root,targetSum,sum,cnt);
+        cnt+=pathSum(root->left,targetSum);
+        cnt+=pathSum(root->right,targetSum);
         return cnt;
     }
 };
