@@ -1,30 +1,30 @@
 class Solution {
 public:
     string minWindow(string s, string t) {
-        if(t.size()>s.size()){
+        if(s.size()<t.size()){
             return "";
         }
-        unordered_map<char,int>mp;
+        unordered_map<int,int>mp;
         for(int i=0;i<t.size();i++){
             mp[t[i]]++;
         }
-        int required=t.size();
         int mini=INT_MAX;
         int start=0;
+        int remaining=t.size();
         int j=0;
         for(int i=0;i<s.size();i++){
             if(mp[s[i]]>0){
-                required--;
+                remaining--;
             }
             mp[s[i]]--;
-            while(required==0){
+            while(remaining==0){
                 if(i-j+1<mini){
                     mini=i-j+1;
                     start=j;
                 }
                 mp[s[j]]++;
                 if(mp[s[j]]>0){
-                    required++;
+                    remaining++;
                 }
                 j++;
             }
