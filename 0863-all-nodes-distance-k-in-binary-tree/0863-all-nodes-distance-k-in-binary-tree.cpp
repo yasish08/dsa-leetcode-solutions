@@ -12,39 +12,35 @@ public:
     vector<int> distanceK(TreeNode* root, TreeNode* target, int k) {
         vector<int>ans;
         if(root==NULL){
-            return ans;
+            return {};
         }
         queue<TreeNode*>q;
         q.push(root);
+        int level=0;
         unordered_map<TreeNode*,TreeNode*>mp;
         while(!q.empty()){
             int size=q.size();
             for(int i=0;i<size;i++){
-               TreeNode*node=q.front();
-               q.pop();
-               if(node->left!=NULL){
-                mp[node->left]=node;
-                q.push(node->left);
-               }
-               if(node->right!=NULL){
-                mp[node->right]=node;
-                q.push(node->right);
-               }
+                TreeNode*node=q.front();
+                q.pop();
+                if(node->left!=NULL){
+                    mp[node->left]=node;
+                    q.push(node->left);
+                }
+                if(node->right!=NULL){
+                    mp[node->right]=node;
+                    q.push(node->right);
+                }
             }
         }
-        queue<TreeNode*>qu;
         unordered_map<TreeNode*,bool>vis;
-        if(target==NULL){
-            return ans;
-        }
         q.push(target);
         vis[target]=true;
-        int level=0;
         while(!q.empty()){
+            int size=q.size();
             if(level==k){
                 break;
             }
-            int size=q.size();
             for(int i=0;i<size;i++){
                 TreeNode*node=q.front();
                 q.pop();
@@ -54,7 +50,7 @@ public:
                 }
                 if(node->right!=NULL&&vis[node->right]==false){
                     q.push(node->right);
-                    vis[node->right]=true;
+                    vis[node->right]=true;             
                 }
                 if(mp[node]!=NULL&&vis[mp[node]]==false){
                     q.push(mp[node]);
@@ -64,8 +60,8 @@ public:
             level++;
         }
         while(!q.empty()){
-            ans.push_back(q.front()->val);
-            q.pop();
+           ans.push_back(q.front()->val);
+           q.pop();
         }
         return ans;
     }
