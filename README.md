@@ -166,6 +166,7 @@ If you are also practicing DSA or preparing for interviews, feel free to explore
 | [0733-flood-fill](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0733-flood-fill) |
 | [0739-daily-temperatures](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0739-daily-temperatures) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0974-subarray-sums-divisible-by-k) |
+| [0992-subarrays-with-k-different-integers](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0992-subarrays-with-k-different-integers) |
 | [0994-rotting-oranges](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0994-rotting-oranges) |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
 | [1019-next-greater-node-in-linked-list](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/1019-next-greater-node-in-linked-list) |
@@ -289,6 +290,7 @@ If you are also practicing DSA or preparing for interviews, feel free to explore
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0863-all-nodes-distance-k-in-binary-tree) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0974-subarray-sums-divisible-by-k) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
+| [0992-subarrays-with-k-different-integers](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0992-subarrays-with-k-different-integers) |
 | [1160-find-words-that-can-be-formed-by-characters](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/1160-find-words-that-can-be-formed-by-characters) |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
 ## Sliding Window
@@ -302,6 +304,7 @@ If you are also practicing DSA or preparing for interviews, feel free to explore
 | [0424-longest-repeating-character-replacement](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0424-longest-repeating-character-replacement) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0567-permutation-in-string](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0567-permutation-in-string) |
+| [0992-subarrays-with-k-different-integers](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0992-subarrays-with-k-different-integers) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
 ## Stack
@@ -659,6 +662,7 @@ If you are also practicing DSA or preparing for interviews, feel free to explore
 | [0383-ransom-note](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0387-first-unique-character-in-a-string) |
 | [0451-sort-characters-by-frequency](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0451-sort-characters-by-frequency) |
+| [0992-subarrays-with-k-different-integers](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0992-subarrays-with-k-different-integers) |
 | [1160-find-words-that-can-be-formed-by-characters](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/1160-find-words-that-can-be-formed-by-characters) |
 ## Matrix
 |  |
