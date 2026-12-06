@@ -11,23 +11,23 @@
  */
 class Solution {
 public:
-    TreeNode* insert(TreeNode*root,int val){
-       if(root==NULL){
-        return new TreeNode(val);
-       }  
-       if(root->val<val){
-         root->right=insert(root->right,val);
-       }
-       else{
-        root->left=insert(root->left,val);
-       }
-       return root;
+    TreeNode* construct(TreeNode* root,int val){
+        if(root==NULL){
+            return new TreeNode(val);
+        }
+        if(root->val<val){
+            root->right=construct(root->right,val);
+        }
+        if(root->val>val){
+            root->left=construct(root->left,val);
+        }
+        return root;
     }
     TreeNode* bstFromPreorder(vector<int>& preorder) {
-       TreeNode*root=NULL;
-       for(int x:preorder){
-        root=insert(root,x);
-       }
-       return root;
+        TreeNode*root=NULL;
+        for(int val:preorder){
+           root=construct(root,val);
+        }
+        return root;
     }
 };
