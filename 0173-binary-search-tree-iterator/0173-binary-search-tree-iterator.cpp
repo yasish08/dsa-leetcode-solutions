@@ -11,14 +11,14 @@
  */
 class BSTIterator {
 public:
-    vector<int>arr;
+    vector<TreeNode*>ans;
     int i=0;
     void inorder(TreeNode*root){
         if(root==NULL){
             return;
         }
         inorder(root->left);
-        arr.push_back(root->val);
+        ans.push_back(root);
         inorder(root->right);
     }
     BSTIterator(TreeNode* root) {
@@ -26,16 +26,13 @@ public:
     }
     
     int next() {
-        int val=arr[i];
+        int val=ans[i]->val;
         i++;
         return val;
     }
     
     bool hasNext() {
-       if(i>=arr.size()){
-        return false;
-       }
-       return true;
+        return i<ans.size();
     }
 };
 
