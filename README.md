@@ -143,6 +143,7 @@ If you are also practicing DSA or preparing for interviews, feel free to explore
 | [0042-trapping-rain-water](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0042-trapping-rain-water) |
 | [0049-group-anagrams](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0049-group-anagrams) |
 | [0053-maximum-subarray](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0053-maximum-subarray) |
+| [0056-merge-intervals](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0056-merge-intervals) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
@@ -422,6 +423,7 @@ If you are also practicing DSA or preparing for interviews, feel free to explore
 | ------- |
 | [0015-3sum](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0015-3sum) |
 | [0049-group-anagrams](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0049-group-anagrams) |
+| [0056-merge-intervals](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0056-merge-intervals) |
 | [0148-sort-list](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0148-sort-list) |
 | [0169-majority-element](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0169-majority-element) |
 | [0215-kth-largest-element-in-an-array](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0215-kth-largest-element-in-an-array) |
@@ -758,4 +760,8 @@ If you are also practicing DSA or preparing for interviews, feel free to explore
 |  |
 | ------- |
 | [0287-find-the-duplicate-number](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0287-find-the-duplicate-number) |
+## Quicksort
+|  |
+| ------- |
+| [0056-merge-intervals](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0056-merge-intervals) |
 <!---LeetCode Topics End-->
