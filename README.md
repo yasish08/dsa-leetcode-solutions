@@ -141,6 +141,7 @@ If you are also practicing DSA or preparing for interviews, feel free to explore
 | [0015-3sum](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0015-3sum) |
 | [0031-next-permutation](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0031-next-permutation) |
 | [0042-trapping-rain-water](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0042-trapping-rain-water) |
+| [0048-rotate-image](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0048-rotate-image) |
 | [0049-group-anagrams](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0049-group-anagrams) |
 | [0053-maximum-subarray](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0053-maximum-subarray) |
 | [0056-merge-intervals](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0056-merge-intervals) |
@@ -358,6 +359,7 @@ If you are also practicing DSA or preparing for interviews, feel free to explore
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0002-add-two-numbers) |
+| [0048-rotate-image](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0048-rotate-image) |
 | [0050-powx-n](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0050-powx-n) |
 | [0070-climbing-stairs](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0070-climbing-stairs) |
 | [0189-rotate-array](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0189-rotate-array) |
@@ -690,6 +692,7 @@ If you are also practicing DSA or preparing for interviews, feel free to explore
 ## Matrix
 |  |
 | ------- |
+| [0048-rotate-image](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0048-rotate-image) |
 | [0200-number-of-islands](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0200-number-of-islands) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [0542-01-matrix](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0542-01-matrix) |
