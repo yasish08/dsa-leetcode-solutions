@@ -1,34 +1,35 @@
 class Solution {
 public:
-    bool dfs(int node,vector<vector<int>>&adj,vector<int>&vis,vector<int>&pathvis){
+    bool dfs(int node,vector<int>&vis,vector<int>&vispath,vector<vector<int>>&adj){
         vis[node]=1;
-        pathvis[node]=1;
-       for(int neighbor:adj[node]){
-        if(!vis[neighbor]){
-           if(dfs(neighbor,adj,vis,pathvis)){
-            return true;
-           }
+        vispath[node]=1;
+        for(int neighbor:adj[node]){
+            if(!vis[neighbor]){
+                if(dfs(neighbor,vis,vispath,adj)){
+                    return true;
+                }
+            }
+            else if(vispath[neighbor]){
+                return true;
+            }
         }
-        else if(pathvis[neighbor]==1){
-            return true;
-
-        }
-       }
-       pathvis[node]=0;
-       return false;
+        vispath[node]=0;
+        return false;
     }
-    bool canFinish(int numCourses, vector<vector<int>>& prerequisites) {
-        vector<vector<int>>adj(numCourses);
+    bool canFinish(int numCourses, vector<vector<int>>& pre) {
+        vector<int>vispath(numCourses,0);
         vector<int>vis(numCourses,0);
-        vector<int>pathvis(numCourses,0);
-        for(auto it:prerequisites){
-            adj[it[1]].push_back(it[0]);
+        vector<vector<int>>adj(numCourses);
+        for(int i=0;i<pre.size();i++){
+            int u=pre[i][0];
+            int v=pre[i][1];
+            adj[u].push_back(v);
         }
-        for(int i=0;i<numCourses;i++){
+        for(int i=0;i<adj.size();i++){
             if(!vis[i]){
-               if(dfs(i,adj,vis,pathvis)){
-                return false;
-               }
+                if(dfs(i,vis,vispath,adj)){
+                    return false;
+                }
             }
         }
         return true;
