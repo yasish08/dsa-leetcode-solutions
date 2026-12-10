@@ -467,6 +467,7 @@ If you are also practicing DSA or preparing for interviews, feel free to explore
 | [0347-top-k-frequent-elements](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0347-top-k-frequent-elements) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [0451-sort-characters-by-frequency](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0451-sort-characters-by-frequency) |
+| [0743-network-delay-time](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0743-network-delay-time) |
 ## Tournament Sort
 |  |
 | ------- |
@@ -556,6 +557,7 @@ If you are also practicing DSA or preparing for interviews, feel free to explore
 | [0662-maximum-width-of-binary-tree](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0662-maximum-width-of-binary-tree) |
 | [0695-max-area-of-island](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0733-flood-fill) |
+| [0743-network-delay-time](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0743-network-delay-time) |
 | [0785-is-graph-bipartite](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0785-is-graph-bipartite) |
 | [0802-find-eventual-safe-states](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0802-find-eventual-safe-states) |
 | [0841-keys-and-rooms](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0841-keys-and-rooms) |
@@ -635,6 +637,7 @@ If you are also practicing DSA or preparing for interviews, feel free to explore
 | [0662-maximum-width-of-binary-tree](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0662-maximum-width-of-binary-tree) |
 | [0695-max-area-of-island](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0733-flood-fill) |
+| [0743-network-delay-time](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0743-network-delay-time) |
 | [0785-is-graph-bipartite](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0785-is-graph-bipartite) |
 | [0802-find-eventual-safe-states](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0802-find-eventual-safe-states) |
 | [0841-keys-and-rooms](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0841-keys-and-rooms) |
@@ -743,6 +746,7 @@ If you are also practicing DSA or preparing for interviews, feel free to explore
 | [0207-course-schedule](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0210-course-schedule-ii) |
 | [0547-number-of-provinces](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0547-number-of-provinces) |
+| [0743-network-delay-time](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0743-network-delay-time) |
 | [0785-is-graph-bipartite](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0785-is-graph-bipartite) |
 | [0802-find-eventual-safe-states](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0802-find-eventual-safe-states) |
 | [0841-keys-and-rooms](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0841-keys-and-rooms) |
@@ -830,4 +834,12 @@ If you are also practicing DSA or preparing for interviews, feel free to explore
 |  |
 | ------- |
 | [0802-find-eventual-safe-states](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0802-find-eventual-safe-states) |
+## Shortest Path
+|  |
+| ------- |
+| [0743-network-delay-time](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0743-network-delay-time) |
+## Dijkstra's Algorithm
+|  |
+| ------- |
+| [0743-network-delay-time](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0743-network-delay-time) |
 <!---LeetCode Topics End-->
