@@ -570,6 +570,7 @@ If you are also practicing DSA or preparing for interviews, feel free to explore
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0863-all-nodes-distance-k-in-binary-tree) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 | [0993-cousins-in-binary-tree](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0993-cousins-in-binary-tree) |
+| [1319-number-of-operations-to-make-network-connected](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/1319-number-of-operations-to-make-network-connected) |
 | [1631-path-with-minimum-effort](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/1631-path-with-minimum-effort) |
 ## Binary Tree
 |  |
@@ -655,6 +656,7 @@ If you are also practicing DSA or preparing for interviews, feel free to explore
 | [0993-cousins-in-binary-tree](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0993-cousins-in-binary-tree) |
 | [0994-rotting-oranges](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0994-rotting-oranges) |
 | [1091-shortest-path-in-binary-matrix](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/1091-shortest-path-in-binary-matrix) |
+| [1319-number-of-operations-to-make-network-connected](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/1319-number-of-operations-to-make-network-connected) |
 | [1631-path-with-minimum-effort](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/1631-path-with-minimum-effort) |
 ## DP on Trees
 |  |
@@ -752,6 +754,7 @@ If you are also practicing DSA or preparing for interviews, feel free to explore
 | [0684-redundant-connection](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0684-redundant-connection) |
 | [0695-max-area-of-island](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0695-max-area-of-island) |
 | [0785-is-graph-bipartite](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0785-is-graph-bipartite) |
+| [1319-number-of-operations-to-make-network-connected](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/1319-number-of-operations-to-make-network-connected) |
 | [1631-path-with-minimum-effort](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/1631-path-with-minimum-effort) |
 ## Graph Theory
 |  |
@@ -766,6 +769,7 @@ If you are also practicing DSA or preparing for interviews, feel free to explore
 | [0787-cheapest-flights-within-k-stops](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0802-find-eventual-safe-states](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0802-find-eventual-safe-states) |
 | [0841-keys-and-rooms](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0841-keys-and-rooms) |
+| [1319-number-of-operations-to-make-network-connected](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/1319-number-of-operations-to-make-network-connected) |
 ## Topological Sort
 |  |
 | ------- |
