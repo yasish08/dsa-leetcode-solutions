@@ -272,6 +272,7 @@ If you are also practicing DSA or preparing for interviews, feel free to explore
 | [0392-is-subsequence](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0392-is-subsequence) |
 | [0542-01-matrix](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0542-01-matrix) |
 | [0647-palindromic-substrings](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0647-palindromic-substrings) |
+| [0787-cheapest-flights-within-k-stops](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0787-cheapest-flights-within-k-stops) |
 | [1749-maximum-absolute-sum-of-any-subarray](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/1749-maximum-absolute-sum-of-any-subarray) |
 ## Hash Table
 |  |
@@ -469,6 +470,7 @@ If you are also practicing DSA or preparing for interviews, feel free to explore
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [0451-sort-characters-by-frequency](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0451-sort-characters-by-frequency) |
 | [0743-network-delay-time](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0743-network-delay-time) |
+| [0787-cheapest-flights-within-k-stops](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0787-cheapest-flights-within-k-stops) |
 | [1631-path-with-minimum-effort](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/1631-path-with-minimum-effort) |
 ## Tournament Sort
 |  |
@@ -561,6 +563,7 @@ If you are also practicing DSA or preparing for interviews, feel free to explore
 | [0733-flood-fill](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0733-flood-fill) |
 | [0743-network-delay-time](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0743-network-delay-time) |
 | [0785-is-graph-bipartite](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0785-is-graph-bipartite) |
+| [0787-cheapest-flights-within-k-stops](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0802-find-eventual-safe-states](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0802-find-eventual-safe-states) |
 | [0841-keys-and-rooms](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0841-keys-and-rooms) |
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0863-all-nodes-distance-k-in-binary-tree) |
@@ -642,6 +645,7 @@ If you are also practicing DSA or preparing for interviews, feel free to explore
 | [0733-flood-fill](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0733-flood-fill) |
 | [0743-network-delay-time](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0743-network-delay-time) |
 | [0785-is-graph-bipartite](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0785-is-graph-bipartite) |
+| [0787-cheapest-flights-within-k-stops](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0802-find-eventual-safe-states](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0802-find-eventual-safe-states) |
 | [0841-keys-and-rooms](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0841-keys-and-rooms) |
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0863-all-nodes-distance-k-in-binary-tree) |
@@ -755,6 +759,7 @@ If you are also practicing DSA or preparing for interviews, feel free to explore
 | [0547-number-of-provinces](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0547-number-of-provinces) |
 | [0743-network-delay-time](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0743-network-delay-time) |
 | [0785-is-graph-bipartite](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0785-is-graph-bipartite) |
+| [0787-cheapest-flights-within-k-stops](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0802-find-eventual-safe-states](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0802-find-eventual-safe-states) |
 | [0841-keys-and-rooms](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0841-keys-and-rooms) |
 ## Topological Sort
@@ -845,6 +850,7 @@ If you are also practicing DSA or preparing for interviews, feel free to explore
 |  |
 | ------- |
 | [0743-network-delay-time](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0743-network-delay-time) |
+| [0787-cheapest-flights-within-k-stops](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0787-cheapest-flights-within-k-stops) |
 ## Dijkstra's Algorithm
 |  |
 | ------- |
