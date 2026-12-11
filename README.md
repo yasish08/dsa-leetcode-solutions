@@ -185,6 +185,7 @@ If you are also practicing DSA or preparing for interviews, feel free to explore
 | [1160-find-words-that-can-be-formed-by-characters](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/1160-find-words-that-can-be-formed-by-characters) |
 | [1200-minimum-absolute-difference](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/1200-minimum-absolute-difference) |
 | [1314-matrix-block-sum](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/1314-matrix-block-sum) |
+| [1497-check-if-array-pairs-are-divisible-by-k](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/1497-check-if-array-pairs-are-divisible-by-k) |
 | [1631-path-with-minimum-effort](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/1631-path-with-minimum-effort) |
 | [1749-maximum-absolute-sum-of-any-subarray](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/1749-maximum-absolute-sum-of-any-subarray) |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
@@ -316,6 +317,7 @@ If you are also practicing DSA or preparing for interviews, feel free to explore
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 | [0992-subarrays-with-k-different-integers](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0992-subarrays-with-k-different-integers) |
 | [1160-find-words-that-can-be-formed-by-characters](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/1160-find-words-that-can-be-formed-by-characters) |
+| [1497-check-if-array-pairs-are-divisible-by-k](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/1497-check-if-array-pairs-are-divisible-by-k) |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
 ## Sliding Window
 |  |
@@ -733,6 +735,7 @@ If you are also practicing DSA or preparing for interviews, feel free to explore
 | [0451-sort-characters-by-frequency](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0451-sort-characters-by-frequency) |
 | [0992-subarrays-with-k-different-integers](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0992-subarrays-with-k-different-integers) |
 | [1160-find-words-that-can-be-formed-by-characters](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/1160-find-words-that-can-be-formed-by-characters) |
+| [1497-check-if-array-pairs-are-divisible-by-k](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/1497-check-if-array-pairs-are-divisible-by-k) |
 ## Matrix
 |  |
 | ------- |
