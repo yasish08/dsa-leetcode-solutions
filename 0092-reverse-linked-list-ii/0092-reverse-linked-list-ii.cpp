@@ -12,27 +12,25 @@ class Solution {
 public:
     ListNode* reverseBetween(ListNode* head, int left, int right) {
         ListNode*curr=head;
-        ListNode*beforeleft=NULL;
+        ListNode dummy(0);
+        dummy.next=head;
+        ListNode* before=&dummy;
         for(int i=1;i<left;i++){
-           beforeleft=curr;
-           curr=curr->next;
+                before=curr;
+          curr=curr->next;
         }
-        ListNode* leftnode=curr;
+        ListNode*start=curr;
+        int len=right-left+1;
         ListNode*prev=NULL;
         ListNode*next;
-        for(int i=left;i<=right;i++){
-             next=curr->next;
-             curr->next=prev;
-             prev=curr;
-             curr=next;
+        for(int i=0;i<len;i++){
+           next=curr->next;
+              curr->next=prev;
+              prev=curr;
+              curr=next;
         }
-        if(beforeleft!=NULL){
-            beforeleft->next=prev;
-        }
-        else{
-            head=prev;
-        }
-        leftnode->next=curr;
-        return head;
+        before->next=prev;
+        start->next=curr;
+        return dummy.next;
     }
 };
