@@ -1,83 +1,83 @@
 class MyLinkedList {
 public:
-    class listnode{
+    class Node{
     public:
-        int val;
-        listnode* next;
-        listnode(int x){
-             val=x;
-             next=NULL;
-        }
+          int data;
+          Node*next;
+          Node(int val){
+            data=val;
+            next=NULL;
+          }
     };
-    listnode*head=NULL;
-    int size = 0;
+    Node*head;
+    int size;
     MyLinkedList() {
-        
+        head=NULL;
+        size=0;
     }
     
     int get(int index) {
-        if(index < 0 || index >= size)
+       if(index<0||index>=size){
         return -1;
-        if(head==NULL){
-            return -1;
-        }
-        listnode*temp=head;
-        for(int i=0;i<index;i++){
-            temp=temp->next;
-        }
-        return temp->val;
+       } 
+       Node*temp=head;
+       for(int i=0;i<index;i++){
+        temp=temp->next;
+       }
+       return temp->data;
     }
     
     void addAtHead(int val) {
-        listnode*newnode=new listnode(val);
-        newnode->next=head;
-        head=newnode;
+        Node* node=new Node(val);
+        node->next=head;
+        head=node;
         size++;
-        
     }
     
     void addAtTail(int val) {
-        listnode*newnode=new listnode(val);
         if(head==NULL){
-           head=newnode;
-           size++;
-           return; 
-           
+            Node*node=new Node(val);
+            node->next=head;
+            head=node;
+            size++;
+            return;
         }
-        listnode*temp=head;
+        Node*temp=head;
         while(temp->next!=NULL){
             temp=temp->next;
         }
-        temp->next=newnode;
+        temp->next=new Node(val);
         size++;
     }
     
     void addAtIndex(int index, int val) {
-        listnode*newnode=new listnode(val);
-        if(index==0){
-            newnode->next=head;
-            head=newnode;
-            size++;
+        if(index<0||index>size){
             return;
         }
-        listnode*temp=head;
+        if(index==0){
+            addAtHead(val);
+            return;
+        }
+        Node*temp=head;
         for(int i=0;i<index-1;i++){
             temp=temp->next;
         }
-        newnode->next=temp->next;
-        temp->next=newnode;
+        Node*node=new Node(val);
+        node->next=temp->next;
+        temp->next=node;
         size++;
     }
     
     void deleteAtIndex(int index) {
-        listnode* temp=head;
-        if(index < 0 || index >= size)
-        return;
-        if(index==0){
-            head=head->next;
-            size--;
+        if(index<0||index>=size){
             return;
         }
+        if(index==0){
+          head=head->next;
+          size--;
+          return;
+        }
+        Node*temp=head;
         for(int i=0;i<index-1;i++){
             temp=temp->next;
         }
@@ -85,3 +85,13 @@ public:
         size--;
     }
 };
+
+/**
+ * Your MyLinkedList object will be instantiated and called as such:
+ * MyLinkedList* obj = new MyLinkedList();
+ * int param_1 = obj->get(index);
+ * obj->addAtHead(val);
+ * obj->addAtTail(val);
+ * obj->addAtIndex(index,val);
+ * obj->deleteAtIndex(index);
+ */
