@@ -4,7 +4,7 @@ public:
         if(parent[node]==node){
             return node;
         }
-        return foundparent(parent[node],parent);
+        return parent[node]=foundparent(parent[node],parent);
     }
     void unionbysize(int pu,int pv,vector<int>&size,vector<int>&parent){
         if(size[pu]<size[pv]){
