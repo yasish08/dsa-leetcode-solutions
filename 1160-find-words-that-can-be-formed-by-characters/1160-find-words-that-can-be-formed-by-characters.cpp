@@ -1,25 +1,24 @@
 class Solution {
 public:
     int countCharacters(vector<string>& words, string chars) {
-        int len=0;
-        unordered_map<int,int>mp1;
-        for(char ch:chars){
-            mp1[ch]++;
-        }
-        for(string str:words){
-            unordered_map<int,int>mp2;
-            int size=str.size();
-            for(char ch:str){
-               mp2[ch]++;
+       unordered_map<int,int>mp;
+       for(char ch:chars){
+        mp[ch]++;
+       }
+       int cnt=0;
+       for(string s:words){
+        unordered_map<int,int>temp=mp;
+        int rem=s.size();
+        for(int i=0;i<s.size();i++){
+            if(temp[s[i]]>0){
+               temp[s[i]]--;
+               rem--; 
             }
-            for(char ch:str){
-                if(mp1[ch]>=mp2[ch]){
-                    size--;
-                }
-            }
-            if(size==0)
-                len+=str.size();
         }
-        return len;
+        if(rem==0){
+            cnt+=s.size();
+        }
+       }
+       return cnt;
     }
 };
