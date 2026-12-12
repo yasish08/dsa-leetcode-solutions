@@ -11,30 +11,30 @@
 class Solution {
 public:
     ListNode* rotateRight(ListNode* head, int k) {
-        ListNode*temp=head;
-        if(head==NULL||head->next==NULL){
+        if(head==NULL){
+            return NULL;
+        }
+        ListNode*curr=head;
+        int n=0;
+        while(curr!=NULL){
+            n++;
+            curr=curr->next;
+        }
+        k=k%n;
+        if(k==0){
             return head;
         }
-        int n=0;
-        while(temp!=NULL){
-            temp=temp->next;
-            n++;
+        ListNode*temp=head;
+        for(int i=0;i<n-k-1;i++){
+          temp=temp->next;
         }
-        temp=head;
-        while(temp->next!=NULL){
-            temp=temp->next;
-        }
-        temp->next=head;
-        temp=head;
-        if(head!=NULL){
-           k=k%n;
-        }
-       
-        for(int i=1;i<n-k;i++){
-            temp=temp->next;
-        }
-        ListNode*newhead=temp->next;
+        ListNode*sechalf=temp->next;
         temp->next=NULL;
-        return newhead;
+        ListNode*sec=sechalf;
+        while(sec->next!=NULL){
+            sec=sec->next;
+        }
+          sec->next=head;
+        return sechalf;
     }
 };
