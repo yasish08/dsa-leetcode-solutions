@@ -1,52 +1,38 @@
 class Solution {
 public:
-    bool dfs(int node,vector<int>&vis,vector<int>&pathvis,vector<vector<int>>&adj){
-       vis[node]=1;
-       pathvis[node]=1;
-       for(int neighbor:adj[node]){
-        if(!vis[neighbor]){
-           if(dfs(neighbor,vis,pathvis,adj)){
-            return true;
-           }
-        }
-        else if(pathvis[neighbor]){
-            return true;
-        }
-       }
-       pathvis[node]=0;
-       return false;
-    }
-    void helper(int node,vector<int>&vis,vector<vector<int>>&adj,vector<int>&ans){
-        vis[node]=1;
-        for(int neighbor:adj[node]){
-            if(!vis[neighbor]){
-                helper(neighbor,vis,adj,ans);
-            }
-        }
-        ans.push_back(node);
-    }
     vector<int> findOrder(int numCourses, vector<vector<int>>& pre) {
-        vector<int>vis(numCourses,0);
-        vector<int>vis1(numCourses,0);
-        vector<int>pathvis(numCourses,0);
+        vector<int>indegree(numCourses,0);
+        vector<int>ans;
         vector<vector<int>>adj(numCourses);
+        queue<int>q;
         for(int i=0;i<pre.size();i++){
-            int u=pre[i][0];
-            int v=pre[i][1];
+            int u=pre[i][1];
+            int v=pre[i][0];
             adj[u].push_back(v);
         }
-        vector<int>ans;
-        for(int i=0;i<numCourses;i++){
-            if(!vis[i]){
-                if(dfs(i,vis,pathvis,adj)){
-                   return {};
+        for(int i=0;i<adj.size();i++){
+           for(int neighbor:adj[i]){
+              indegree[neighbor]++;
+            }
+        }
+        for(int i=0;i<indegree.size();i++){
+            if(indegree[i]==0){
+                q.push(i);
+            }
+        }
+        while(!q.empty()){
+            int node=q.front();
+            ans.push_back(node);
+            q.pop();
+            for(int neighbor:adj[node]){
+                indegree[neighbor]--;
+                if(indegree[neighbor]==0){
+                    q.push(neighbor);
                 }
             }
         }
-        for(int i=0;i<numCourses;i++){
-            if(!vis1[i]){
-                helper(i,vis1,adj,ans);
-            }
+        if(numCourses>ans.size()){
+            return {};
         }
         return ans;
     }
