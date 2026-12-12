@@ -10,38 +10,29 @@
  */
 class Solution {
 public:
-    ListNode* reverse(ListNode*head,ListNode*temp){
-        ListNode*curr=head;
-        ListNode*prev=NULL;
-        ListNode*next;
-        while(curr!=temp){
-            next=curr->next;
-            curr->next=prev;
-            prev=curr;
-            curr=next;
-        }
-        return prev;
-    }
     ListNode* reverseKGroup(ListNode* head, int k) {
-        ListNode* dummy=new ListNode(0);
-        dummy->next=head;
-        ListNode*prev=dummy;
-        while(head!=NULL){
-            ListNode*temp=head;
-            int cnt=0;
-            while(temp!=NULL &&cnt<k){
-                temp=temp->next;
-                cnt++;
-            }
-            if(cnt<k){
-                break;
-            }
-            ListNode* newhead=reverse(head,temp);
-            prev->next=newhead;
-            head->next=temp;
-            prev=head;
-            head=temp;
+        if(head==NULL){
+            return NULL;
         }
-        return dummy->next;
+         ListNode*temp=head;
+        int count=0;
+        while(temp!=NULL&&count<k){
+            count++;
+            temp=temp->next;
+        }
+        if(count<k){
+            return head;
+        }
+        ListNode* curr=head;
+        ListNode* next;
+        ListNode* prev=NULL;
+        for(int i=0;i<k&&curr!=NULL;i++){
+           next=curr->next;
+           curr->next=prev;
+           prev=curr;
+           curr=next;
+        }
+        head->next=reverseKGroup(curr,k);
+        return prev; 
     }
 };
