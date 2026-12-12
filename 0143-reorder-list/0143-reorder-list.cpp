@@ -11,33 +11,38 @@
 class Solution {
 public:
     void reorderList(ListNode* head) {
-        ListNode*fast=head->next;
-        ListNode*slow=head;
-        while(fast!=NULL&&fast->next!=NULL){
-            fast=fast->next->next;
-            slow=slow->next;
+        if(head==NULL||head->next==NULL){
+            return ;
         }
-        ListNode* second= slow->next;
-        slow->next=NULL;
-        ListNode*curr=second;
-        ListNode*next;
-        ListNode*prev=NULL;
-        while(curr!=NULL){
-            next=curr->next;
-            curr->next=prev;
-            prev=curr;
-            curr=next;
-        }
-        second=prev;
-        ListNode* temp1=head;
-        ListNode* temp2=second;
-        while(temp1!=NULL&&temp2!=NULL){
-            ListNode* next1=temp1->next;
-            ListNode* next2=temp2->next;
-            temp1->next=temp2;
-            temp2->next=next1;
-            temp1=next1;
-            temp2=next2;
-        }
+       ListNode*fast=head;
+       ListNode*slow=head;
+       ListNode*prev=NULL;
+       while(fast!=NULL&&fast->next!=NULL){
+        fast=fast->next->next;
+        prev=slow;
+        slow=slow->next;
+       } 
+       prev->next=NULL;
+       ListNode*curr=slow;
+       prev=NULL;
+       ListNode*next;
+       while(curr!=NULL){
+        next=curr->next;
+        curr->next=prev;
+        prev=curr;
+        curr=next;
+       }
+      ListNode dummy(0);
+      ListNode*a=head;
+      ListNode*b=prev;
+      ListNode*tail=&dummy;
+      while(a!=NULL&&b!=NULL){
+        tail->next=a;
+        a=a->next;
+        tail=tail->next;
+        tail->next=b;
+        b=b->next;
+        tail=tail->next;
+      }
     }
 };
