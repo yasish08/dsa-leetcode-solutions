@@ -11,20 +11,20 @@
  */
 class Solution {
 public:
-    int helper(TreeNode*root){
-       if(root==NULL){
+    int dfs(TreeNode*root){
+      if(root==NULL){
         return 0;
-       }
-       int left=helper(root->left);
-       int right=helper(root->right);
-       return 1+max(left,right);
+      } 
+      int left=dfs(root->left);
+      int right=dfs(root->right);
+      return 1+max(left,right);
     }
     bool isBalanced(TreeNode* root) {
         if(root==NULL){
             return true;
         }
-        int left=helper(root->left);
-        int right=helper(root->right);
+        int left=dfs(root->left);
+        int right=dfs(root->right);
         if(abs(left-right)>1){
             return false;
         }
