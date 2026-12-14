@@ -11,60 +11,36 @@
 class Solution {
 public:
     ListNode* addTwoNumbers(ListNode* l1, ListNode* l2) {
-        ListNode*curr=l1;
-        ListNode*next;
-        ListNode*prev=NULL;
-        while(curr!=NULL){
-            next=curr->next;
-            curr->next=prev;
-            prev=curr;
-            curr=next;
+        stack<int>st1;
+        ListNode*head=NULL;
+        stack<int>st2;
+        ListNode*temp=l1;
+        while(temp){
+            st1.push(temp->val);
+            temp=temp->next;
         }
-        ListNode*curri=l2;
-        ListNode*nexti;
-        ListNode*previ=NULL;
-        while(curri!=NULL){
-            nexti=curri->next;
-            curri->next=previ;
-            previ=curri;
-            curri=nexti;
+        temp=l2;
+        while(temp){
+            st2.push(temp->val);
+            temp=temp->next;
         }
-        ListNode*dummy=new ListNode(0);
-        ListNode*temp=dummy;
         int carry=0;
-        while(previ!=NULL||prev!=NULL||carry!=0){
-            int x=0;
-            int y=0;
-            if(previ!=NULL){
-                y=previ->val;
+        while(!st1.empty()||!st2.empty()||carry!=0){
+            int sum=carry;
+            if(!st1.empty()){
+                sum+=st1.top();
+                st1.pop();
             }
-            if(prev!=NULL){
-                x=prev->val;
+            if(!st2.empty()){
+                sum+=st2.top();
+                st2.pop();
             }
-            int sum=x+y+carry;
             int digit=sum%10;
             carry=sum/10;
-            temp->next=new ListNode(digit);
-            temp=temp->next;
-            if(previ!=NULL){
-                previ=previ->next;
-            }
-            if(prev!=NULL){
-                prev=prev->next;
-            }
+            ListNode*node=new ListNode(digit);
+            node->next=head;
+            head=node;
         }
-        ListNode* currAns = dummy->next;
-        ListNode* prevAns = NULL;
-
-        while(currAns != NULL) {
-            ListNode* nextAns = currAns->next;
-
-            currAns->next = prevAns;
-
-            prevAns = currAns;
-            currAns = nextAns;
-        }
-
-        return prevAns;
+        return head;
     }
 };
