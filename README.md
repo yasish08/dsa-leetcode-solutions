@@ -188,6 +188,7 @@ If you are also practicing DSA or preparing for interviews, feel free to explore
 | [1497-check-if-array-pairs-are-divisible-by-k](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/1497-check-if-array-pairs-are-divisible-by-k) |
 | [1631-path-with-minimum-effort](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/1631-path-with-minimum-effort) |
 | [1749-maximum-absolute-sum-of-any-subarray](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/1749-maximum-absolute-sum-of-any-subarray) |
+| [1823-find-the-winner-of-the-circular-game](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/1823-find-the-winner-of-the-circular-game) |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
 | [2559-count-vowel-strings-in-ranges](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/2559-count-vowel-strings-in-ranges) |
 ## Two Pointers
@@ -382,6 +383,7 @@ If you are also practicing DSA or preparing for interviews, feel free to explore
 | [0268-missing-number](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0268-missing-number) |
 | [0445-add-two-numbers-ii](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0445-add-two-numbers-ii) |
 | [0523-continuous-subarray-sum](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0523-continuous-subarray-sum) |
+| [1823-find-the-winner-of-the-circular-game](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/1823-find-the-winner-of-the-circular-game) |
 ## Recursion
 |  |
 | ------- |
@@ -390,6 +392,7 @@ If you are also practicing DSA or preparing for interviews, feel free to explore
 | [0025-reverse-nodes-in-k-group](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0025-reverse-nodes-in-k-group) |
 | [0050-powx-n](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0050-powx-n) |
 | [0143-reorder-list](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0143-reorder-list) |
+| [1823-find-the-winner-of-the-circular-game](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/1823-find-the-winner-of-the-circular-game) |
 | [2487-remove-nodes-from-linked-list](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/2487-remove-nodes-from-linked-list) |
 ## Linked List
 |  |
@@ -805,6 +808,7 @@ If you are also practicing DSA or preparing for interviews, feel free to explore
 | ------- |
 | [0239-sliding-window-maximum](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0239-sliding-window-maximum) |
 | [0387-first-unique-character-in-a-string](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0387-first-unique-character-in-a-string) |
+| [1823-find-the-winner-of-the-circular-game](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/1823-find-the-winner-of-the-circular-game) |
 ## Monotonic Queue
 |  |
 | ------- |
@@ -884,4 +888,8 @@ If you are also practicing DSA or preparing for interviews, feel free to explore
 |  |
 | ------- |
 | [0146-lru-cache](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0146-lru-cache) |
+## Simulation
+|  |
+| ------- |
+| [1823-find-the-winner-of-the-circular-game](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/1823-find-the-winner-of-the-circular-game) |
 <!---LeetCode Topics End-->
