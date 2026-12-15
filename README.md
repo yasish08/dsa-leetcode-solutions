@@ -289,6 +289,7 @@ If you are also practicing DSA or preparing for interviews, feel free to explore
 | [0127-word-ladder](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0127-word-ladder) |
 | [0133-clone-graph](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0133-clone-graph) |
 | [0142-linked-list-cycle-ii](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0142-linked-list-cycle-ii) |
+| [0146-lru-cache](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0146-lru-cache) |
 | [0160-intersection-of-two-linked-lists](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0160-intersection-of-two-linked-lists) |
 | [0169-majority-element](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0169-majority-element) |
 | [0205-isomorphic-strings](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0205-isomorphic-strings) |
@@ -407,6 +408,7 @@ If you are also practicing DSA or preparing for interviews, feel free to explore
 | [0116-populating-next-right-pointers-in-each-node](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0116-populating-next-right-pointers-in-each-node) |
 | [0142-linked-list-cycle-ii](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0142-linked-list-cycle-ii) |
 | [0143-reorder-list](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0143-reorder-list) |
+| [0146-lru-cache](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0146-lru-cache) |
 | [0148-sort-list](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0148-sort-list) |
 | [0160-intersection-of-two-linked-lists](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0160-intersection-of-two-linked-lists) |
 | [0328-odd-even-linked-list](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0328-odd-even-linked-list) |
@@ -418,6 +420,7 @@ If you are also practicing DSA or preparing for interviews, feel free to explore
 ## Design
 |  |
 | ------- |
+| [0146-lru-cache](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0146-lru-cache) |
 | [0173-binary-search-tree-iterator](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0173-binary-search-tree-iterator) |
 | [0295-find-median-from-data-stream](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0295-find-median-from-data-stream) |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0297-serialize-and-deserialize-binary-tree) |
@@ -877,4 +880,8 @@ If you are also practicing DSA or preparing for interviews, feel free to explore
 | ------- |
 | [0743-network-delay-time](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0743-network-delay-time) |
 | [1631-path-with-minimum-effort](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/1631-path-with-minimum-effort) |
+## Doubly-Linked List
+|  |
+| ------- |
+| [0146-lru-cache](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0146-lru-cache) |
 <!---LeetCode Topics End-->
