@@ -12,22 +12,12 @@
 class Solution {
 public:
     TreeNode* invertTree(TreeNode* root) {
-        queue<TreeNode*>q;
         if(root==NULL){
             return NULL;
         }
-        q.push(root);
-        while(!q.empty()){
-            TreeNode*node=q.front();
-            q.pop();
-            swap(node->left,node->right);
-            if(node->left!=NULL){
-                q.push(node->left);
-            }
-            if(node->right!=NULL){
-                q.push(node->right);
-            }
-        }
+        swap(root->left,root->right);
+        invertTree(root->left);
+        invertTree(root->right);
         return root;
     }
 };
