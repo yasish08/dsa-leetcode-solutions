@@ -141,6 +141,7 @@ If you are also practicing DSA or preparing for interviews, feel free to explore
 | [0015-3sum](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0015-3sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0031-next-permutation](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0031-next-permutation) |
+| [0035-search-insert-position](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0035-search-insert-position) |
 | [0036-valid-sudoku](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0036-valid-sudoku) |
 | [0041-first-missing-positive](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0041-first-missing-positive) |
 | [0042-trapping-rain-water](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0042-trapping-rain-water) |
@@ -739,6 +740,7 @@ If you are also practicing DSA or preparing for interviews, feel free to explore
 ## Binary Search Tree
 |  |
 | ------- |
+| [0035-search-insert-position](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0035-search-insert-position) |
 | [0098-validate-binary-search-tree](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0098-validate-binary-search-tree) |
 | [0099-recover-binary-search-tree](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0099-recover-binary-search-tree) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
