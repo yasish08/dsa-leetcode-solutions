@@ -11,16 +11,29 @@
  */
 class Solution {
 public:
+    void serialize(TreeNode*root,string &s){
+        if(root==NULL){
+            s+=",#";
+            return;
+        }
+        s+=','+to_string(root->val);
+        serialize(root->left,s);
+        serialize(root->right,s);
+    }
     bool isSameTree(TreeNode* p, TreeNode* q) {
-       if(p==NULL&&q==NULL){
-        return true;
-       } 
-       if(p==NULL||q==NULL){
+        if(p==NULL&&q==NULL){
+            return true;
+        }
+        if(p==NULL||q==NULL){
+            return false;
+        }
+        string s1;
+        string s2;
+        serialize(p,s1);
+        serialize(q,s2);
+        if(s1==s2){
+            return true;
+        }
         return false;
-       }
-       if(p->val!=q->val){
-        return false;
-       }
-       return isSameTree(p->left,q->left)&&isSameTree(p->right,q->right);
     }
 };
