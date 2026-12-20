@@ -11,22 +11,23 @@
  */
 class Solution {
 public:
-    bool dfs(TreeNode* root,int sum,int targetsum){
-        if(root==NULL){
-            return false;
-        }
-        sum+=root->val;
-        if(root->left==NULL&&root->right==NULL)
-        if(sum==targetsum){
+    bool dfs(TreeNode*root,int targetSum,int sum){
+       if(root==NULL){
+          return false;
+       }
+       sum+=root->val;
+       if(root->left==NULL&&root->right==NULL){
+        if(sum==targetSum){
             return true;
         }
-        return dfs(root->left,sum,targetsum)||dfs(root->right,sum,targetsum);
+       }
+       return dfs(root->left,targetSum,sum)||dfs(root->right,targetSum,sum);
     }
-    bool hasPathSum(TreeNode* root, int targetsum) {
+    bool hasPathSum(TreeNode* root, int targetSum) {
         if(root==NULL){
             return false;
         }
         int sum=0;
-        return dfs(root,sum,targetsum);
+        return dfs(root,targetSum,sum);
     }
 };
