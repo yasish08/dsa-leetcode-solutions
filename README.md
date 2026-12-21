@@ -197,6 +197,7 @@ If you are also practicing DSA or preparing for interviews, feel free to explore
 | [1631-path-with-minimum-effort](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/1631-path-with-minimum-effort) |
 | [1749-maximum-absolute-sum-of-any-subarray](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/1749-maximum-absolute-sum-of-any-subarray) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/1823-find-the-winner-of-the-circular-game) |
+| [1870-minimum-speed-to-arrive-on-time](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/1870-minimum-speed-to-arrive-on-time) |
 | [2150-find-all-lonely-numbers-in-the-array](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/2150-find-all-lonely-numbers-in-the-array) |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
 | [2559-count-vowel-strings-in-ranges](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/2559-count-vowel-strings-in-ranges) |
@@ -769,6 +770,7 @@ If you are also practicing DSA or preparing for interviews, feel free to explore
 | [0713-subarray-product-less-than-k](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0713-subarray-product-less-than-k) |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
 | [1631-path-with-minimum-effort](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/1631-path-with-minimum-effort) |
+| [1870-minimum-speed-to-arrive-on-time](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/1870-minimum-speed-to-arrive-on-time) |
 ## Quickselect
 |  |
 | ------- |
