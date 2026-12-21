@@ -194,6 +194,7 @@ If you are also practicing DSA or preparing for interviews, feel free to explore
 | [1314-matrix-block-sum](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/1314-matrix-block-sum) |
 | [1381-design-a-stack-with-increment-operation](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/1381-design-a-stack-with-increment-operation) |
 | [1497-check-if-array-pairs-are-divisible-by-k](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/1497-check-if-array-pairs-are-divisible-by-k) |
+| [1552-magnetic-force-between-two-balls](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/1552-magnetic-force-between-two-balls) |
 | [1631-path-with-minimum-effort](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/1631-path-with-minimum-effort) |
 | [1749-maximum-absolute-sum-of-any-subarray](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/1749-maximum-absolute-sum-of-any-subarray) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/1823-find-the-winner-of-the-circular-game) |
@@ -505,6 +506,7 @@ If you are also practicing DSA or preparing for interviews, feel free to explore
 | [0721-accounts-merge](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0721-accounts-merge) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 | [1200-minimum-absolute-difference](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/1200-minimum-absolute-difference) |
+| [1552-magnetic-force-between-two-balls](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/1552-magnetic-force-between-two-balls) |
 ## Merge Sort
 |  |
 | ------- |
@@ -769,6 +771,7 @@ If you are also practicing DSA or preparing for interviews, feel free to explore
 | [0701-insert-into-a-binary-search-tree](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0701-insert-into-a-binary-search-tree) |
 | [0713-subarray-product-less-than-k](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0713-subarray-product-less-than-k) |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
+| [1552-magnetic-force-between-two-balls](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/1552-magnetic-force-between-two-balls) |
 | [1631-path-with-minimum-effort](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/1631-path-with-minimum-effort) |
 | [1870-minimum-speed-to-arrive-on-time](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/1870-minimum-speed-to-arrive-on-time) |
 ## Quickselect
