@@ -179,6 +179,7 @@ If you are also practicing DSA or preparing for interviews, feel free to explore
 | [0542-01-matrix](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0542-01-matrix) |
 | [0560-subarray-sum-equals-k](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0560-subarray-sum-equals-k) |
 | [0622-design-circular-queue](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0622-design-circular-queue) |
+| [0641-design-circular-deque](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0641-design-circular-deque) |
 | [0695-max-area-of-island](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0695-max-area-of-island) |
 | [0713-subarray-product-less-than-k](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0713-subarray-product-less-than-k) |
 | [0721-accounts-merge](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0721-accounts-merge) |
@@ -456,6 +457,7 @@ If you are also practicing DSA or preparing for interviews, feel free to explore
 | [0328-odd-even-linked-list](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0328-odd-even-linked-list) |
 | [0445-add-two-numbers-ii](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0445-add-two-numbers-ii) |
 | [0622-design-circular-queue](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0622-design-circular-queue) |
+| [0641-design-circular-deque](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0641-design-circular-deque) |
 | [0707-design-linked-list](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0707-design-linked-list) |
 | [1019-next-greater-node-in-linked-list](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/1019-next-greater-node-in-linked-list) |
 | [2130-maximum-twin-sum-of-a-linked-list](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/2130-maximum-twin-sum-of-a-linked-list) |
@@ -471,6 +473,7 @@ If you are also practicing DSA or preparing for interviews, feel free to explore
 | [0295-find-median-from-data-stream](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0295-find-median-from-data-stream) |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0297-serialize-and-deserialize-binary-tree) |
 | [0622-design-circular-queue](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0622-design-circular-queue) |
+| [0641-design-circular-deque](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0641-design-circular-deque) |
 | [0707-design-linked-list](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0707-design-linked-list) |
 | [1381-design-a-stack-with-increment-operation](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/1381-design-a-stack-with-increment-operation) |
 ## Floyd's Cycle Finding Algorithm
@@ -876,6 +879,7 @@ If you are also practicing DSA or preparing for interviews, feel free to explore
 | [0239-sliding-window-maximum](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0239-sliding-window-maximum) |
 | [0387-first-unique-character-in-a-string](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0387-first-unique-character-in-a-string) |
 | [0622-design-circular-queue](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0622-design-circular-queue) |
+| [0641-design-circular-deque](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0641-design-circular-deque) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/1823-find-the-winner-of-the-circular-game) |
 ## Monotonic Queue
 |  |
