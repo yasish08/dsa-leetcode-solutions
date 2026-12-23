@@ -1,33 +1,39 @@
 class MedianFinder {
 public:
+    priority_queue<int>left;
+    priority_queue<int,vector<int>,greater<int>>right;
     MedianFinder() {
         
     }
-    priority_queue<int>maxheap;
-    priority_queue<int,vector<int>,greater<int>>minheap;
+    
     void addNum(int num) {
-       if(maxheap.empty()||num<=maxheap.top()){
-        maxheap.push(num);
-       } 
-       else{
-        minheap.push(num);
-       }
-       if(maxheap.size()>minheap.size()+1){
-        minheap.push(maxheap.top());
-        maxheap.pop();
-       }
-       else if(minheap.size()>maxheap.size()){
-        maxheap.push(minheap.top());
-        minheap.pop();
-       }
+        if(left.empty()){
+            left.push(num);
+        }
+        else{
+            if(num>left.top()){
+              right.push(num);
+            }
+            else{
+              left.push(num);
+            }
+        }
+        if(right.size()>left.size()){
+           left.push(right.top());
+           right.pop();
+        }
+        else if(right.size()+1<left.size()){
+            right.push(left.top());
+            left.pop();
+        }
     }
     
     double findMedian() {
-        if(maxheap.size()>minheap.size()){
-            return maxheap.top();
+        if(left.size()>right.size()){
+            return (double)left.top();
         }
         else{
-            return (maxheap.top()+minheap.top())/2.0;
+            return ((double)right.top()+left.top())/2.0;
         }
     }
 };
