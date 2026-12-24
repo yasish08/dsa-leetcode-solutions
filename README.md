@@ -426,6 +426,7 @@ If you are also practicing DSA or preparing for interviews, feel free to explore
 | [0002-add-two-numbers](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0002-add-two-numbers) |
 | [0048-rotate-image](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0048-rotate-image) |
 | [0050-powx-n](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0050-powx-n) |
+| [0069-sqrtx](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0069-sqrtx) |
 | [0070-climbing-stairs](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0070-climbing-stairs) |
 | [0189-rotate-array](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0189-rotate-array) |
 | [0268-missing-number](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0268-missing-number) |
@@ -785,6 +786,7 @@ If you are also practicing DSA or preparing for interviews, feel free to explore
 | ------- |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0035-search-insert-position](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0035-search-insert-position) |
+| [0069-sqrtx](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0069-sqrtx) |
 | [0098-validate-binary-search-tree](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0098-validate-binary-search-tree) |
 | [0099-recover-binary-search-tree](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0099-recover-binary-search-tree) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
@@ -1001,4 +1003,8 @@ If you are also practicing DSA or preparing for interviews, feel free to explore
 |  |
 | ------- |
 | [0692-top-k-frequent-words](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0692-top-k-frequent-words) |
+## Newton's Method
+|  |
+| ------- |
+| [0069-sqrtx](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0069-sqrtx) |
 <!---LeetCode Topics End-->
