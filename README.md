@@ -918,6 +918,7 @@ If you are also practicing DSA or preparing for interviews, feel free to explore
 | [0268-missing-number](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0268-missing-number) |
 | [0287-find-the-duplicate-number](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0287-find-the-duplicate-number) |
 | [0389-find-the-difference](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0389-find-the-difference) |
+| [0693-binary-number-with-alternating-bits](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0693-binary-number-with-alternating-bits) |
 ## Manacher
 |  |
 | ------- |
