@@ -157,6 +157,7 @@ If you are also practicing DSA or preparing for interviews, feel free to explore
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0130-surrounded-regions](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0130-surrounded-regions) |
 | [0134-gas-station](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0134-gas-station) |
+| [0137-single-number-ii](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0137-single-number-ii) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0162-find-peak-element](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0162-find-peak-element) |
 | [0169-majority-element](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0169-majority-element) |
@@ -914,6 +915,7 @@ If you are also practicing DSA or preparing for interviews, feel free to explore
 ## Bit Manipulation
 |  |
 | ------- |
+| [0137-single-number-ii](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0137-single-number-ii) |
 | [0191-number-of-1-bits](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0191-number-of-1-bits) |
 | [0268-missing-number](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0268-missing-number) |
 | [0287-find-the-duplicate-number](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0287-find-the-duplicate-number) |
