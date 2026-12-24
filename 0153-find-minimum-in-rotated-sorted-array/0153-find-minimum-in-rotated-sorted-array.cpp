@@ -12,6 +12,6 @@ public:
             high=mid;
         }
        } 
-       return arr[low];
+       return arr[high];
     }
 };
