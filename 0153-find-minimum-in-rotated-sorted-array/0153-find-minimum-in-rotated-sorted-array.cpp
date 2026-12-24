@@ -1,17 +1,17 @@
 class Solution {
 public:
-    int findMin(vector<int>& nums) {
-        int low=0;
-        int high=nums.size()-1;
+    int findMin(vector<int>& arr) {
+       int low=0;
+       int high=arr.size()-1;
         while(low<high){
-            int mid=low+(high-low)/2;
-            if(nums[mid]>nums[high]){
-                low=mid+1;
-            }
-            else{
-                high=mid;
-            }
+        int mid=low+(high-low)/2;
+        if(arr[mid]>arr[high]){
+            low=mid+1;
         }
-        return nums[high];
+        else{
+            high=mid;
+        }
+       } 
+       return arr[low];
     }
 };
