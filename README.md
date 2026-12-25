@@ -163,6 +163,7 @@ If you are also practicing DSA or preparing for interviews, feel free to explore
 | [0130-surrounded-regions](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0130-surrounded-regions) |
 | [0134-gas-station](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0134-gas-station) |
 | [0137-single-number-ii](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0137-single-number-ii) |
+| [0152-maximum-product-subarray](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0152-maximum-product-subarray) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0162-find-peak-element](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0162-find-peak-element) |
 | [0169-majority-element](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0169-majority-element) |
@@ -312,6 +313,7 @@ If you are also practicing DSA or preparing for interviews, feel free to explore
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0124-binary-tree-maximum-path-sum) |
+| [0152-maximum-product-subarray](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0152-maximum-product-subarray) |
 | [0392-is-subsequence](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0392-is-subsequence) |
 | [0542-01-matrix](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0542-01-matrix) |
 | [0647-palindromic-substrings](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0647-palindromic-substrings) |
