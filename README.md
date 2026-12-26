@@ -183,6 +183,7 @@ If you are also practicing DSA or preparing for interviews, feel free to explore
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [0417-pacific-atlantic-water-flow](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0417-pacific-atlantic-water-flow) |
 | [0485-max-consecutive-ones](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0485-max-consecutive-ones) |
+| [0494-target-sum](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0494-target-sum) |
 | [0496-next-greater-element-i](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0496-next-greater-element-i) |
 | [0523-continuous-subarray-sum](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0523-continuous-subarray-sum) |
 | [0525-contiguous-array](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0525-contiguous-array) |
@@ -318,6 +319,7 @@ If you are also practicing DSA or preparing for interviews, feel free to explore
 | [0124-binary-tree-maximum-path-sum](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0152-maximum-product-subarray](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0152-maximum-product-subarray) |
 | [0392-is-subsequence](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0392-is-subsequence) |
+| [0494-target-sum](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0494-target-sum) |
 | [0542-01-matrix](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0542-01-matrix) |
 | [0647-palindromic-substrings](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0647-palindromic-substrings) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0787-cheapest-flights-within-k-stops) |
@@ -790,6 +792,7 @@ If you are also practicing DSA or preparing for interviews, feel free to explore
 | ------- |
 | [0078-subsets](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0078-subsets) |
 | [0113-path-sum-ii](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0113-path-sum-ii) |
+| [0494-target-sum](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0494-target-sum) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -1033,4 +1036,12 @@ If you are also practicing DSA or preparing for interviews, feel free to explore
 |  |
 | ------- |
 | [0069-sqrtx](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0069-sqrtx) |
+## Knapsack Problem
+|  |
+| ------- |
+| [0494-target-sum](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0494-target-sum) |
+## 0-1 Knapsack
+|  |
+| ------- |
+| [0494-target-sum](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0494-target-sum) |
 <!---LeetCode Topics End-->
