@@ -10,19 +10,23 @@
  * };
  */
 class Solution {
-public:
-    int helper(TreeNode* root,int &maxi){
+public: 
+    int dfs(TreeNode*root,int &maxi){
+       if(root==NULL){
+        return 0;
+       }
+       int left=max(0,dfs(root->left,maxi));
+       int right=max(0,dfs(root->right,maxi));
+       maxi=max(maxi,root->val+left+right);
+       return root->val+max(left,right);
+    }
+    int maxPathSum(TreeNode* root) {
         if(root==NULL){
             return 0;
         }
-        int left=max(0,helper(root->left,maxi));
-        int right=max(0,helper(root->right,maxi));
-        maxi=max(maxi,root->val+left+right);
-        return root->val+max(left,right);
-    }
-    int maxPathSum(TreeNode* root) {
         int maxi=INT_MIN;
-        helper(root,maxi);
-        return maxi;
+         dfs(root,maxi);
+         return maxi;
+
     }
 };
