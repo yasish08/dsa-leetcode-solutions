@@ -9,15 +9,15 @@ public:
         mp['u']=1;
         int cnt=0;
         for(int i=0;i<k;i++){
-           if(mp.find(s[i])!=mp.end()){
-            cnt++;
-           }
+            if(mp.find(s[i])!=mp.end()){
+                cnt++;
+            }
         }
         int maxi=cnt;
         for(int i=k;i<s.size();i++){
             char outgoing=s[i-k];
             if(mp.find(outgoing)!=mp.end()){
-                cnt--;
+              cnt--;
             }
             if(mp.find(s[i])!=mp.end()){
                 cnt++;
