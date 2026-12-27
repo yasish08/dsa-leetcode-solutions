@@ -269,6 +269,7 @@ If you are also practicing DSA or preparing for interviews, feel free to explore
 | [0005-longest-palindromic-substring](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0005-longest-palindromic-substring) |
 | [0008-string-to-integer-atoi](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0008-string-to-integer-atoi) |
 | [0020-valid-parentheses](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0020-valid-parentheses) |
+| [0022-generate-parentheses](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0022-generate-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0032-longest-valid-parentheses) |
 | [0049-group-anagrams](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0049-group-anagrams) |
 | [0076-minimum-window-substring](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0076-minimum-window-substring) |
@@ -317,6 +318,7 @@ If you are also practicing DSA or preparing for interviews, feel free to explore
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0005-longest-palindromic-substring) |
+| [0022-generate-parentheses](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0022-generate-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0032-longest-valid-parentheses) |
 | [0042-trapping-rain-water](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0042-trapping-rain-water) |
 | [0053-maximum-subarray](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0053-maximum-subarray) |
@@ -430,6 +432,7 @@ If you are also practicing DSA or preparing for interviews, feel free to explore
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0020-valid-parentheses) |
+| [0022-generate-parentheses](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0022-generate-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0032-longest-valid-parentheses) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 ## Monotonic Stack
@@ -801,6 +804,7 @@ If you are also practicing DSA or preparing for interviews, feel free to explore
 ## Backtracking
 |  |
 | ------- |
+| [0022-generate-parentheses](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0022-generate-parentheses) |
 | [0039-combination-sum](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0039-combination-sum) |
 | [0040-combination-sum-ii](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0040-combination-sum-ii) |
 | [0046-permutations](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0046-permutations) |
