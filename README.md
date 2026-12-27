@@ -146,6 +146,7 @@ If you are also practicing DSA or preparing for interviews, feel free to explore
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0035-search-insert-position](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0035-search-insert-position) |
 | [0036-valid-sudoku](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0036-valid-sudoku) |
+| [0039-combination-sum](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0039-combination-sum) |
 | [0041-first-missing-positive](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0041-first-missing-positive) |
 | [0042-trapping-rain-water](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0042-trapping-rain-water) |
 | [0048-rotate-image](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0048-rotate-image) |
@@ -795,6 +796,7 @@ If you are also practicing DSA or preparing for interviews, feel free to explore
 ## Backtracking
 |  |
 | ------- |
+| [0039-combination-sum](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0039-combination-sum) |
 | [0078-subsets](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0090-subsets-ii) |
 | [0113-path-sum-ii](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0113-path-sum-ii) |
