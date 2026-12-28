@@ -3,6 +3,7 @@ public:
     void helper(string digits,string temp,vector<string>&ans,int  i,unordered_map<int,string>&mp){
        if(temp.size()==digits.size()){
         ans.push_back(temp);
+        return;
        }
         string s=mp[digits[i]];
         for(char ch:s){
