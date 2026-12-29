@@ -4,20 +4,24 @@ public:
         if(nums.size()==1){
             return nums[0];
         }
-       vector<int>dp(nums.size()+2,0);
-       for(int i=nums.size()-1;i>0;i--){
-        int pick=nums[i]+dp[i+2];
-        int notpick=dp[i+1];
-        dp[i]=max(pick,notpick);
-       }
-       int a=dp[1];
-       fill(dp.begin(),dp.end(),0);
-       for(int i=nums.size()-2;i>=0;i--){
-        int pick=nums[i]+dp[i+2];
-        int notpick=dp[i+1];
-        dp[i]=max(pick,notpick);
-       }
-       int b=dp[0];
-       return max(a,b);
+        int next1=0;
+        int next2=0;
+        for(int i=nums.size()-1;i>0;i--){
+           int pick=nums[i]+next2;
+           int notpick=next1;
+           next2=next1;
+           next1=max(pick,notpick);
+        }
+        int a=next1;
+        next1=0;
+        next2=0;
+        for(int i=nums.size()-2;i>=0;i--){
+           int pick=nums[i]+next2;
+           int notpick=next1;
+           next2=next1;
+           next1=max(pick,notpick);
+        }
+        int b=next1;
+        return max(a,b);   
     }
 };
