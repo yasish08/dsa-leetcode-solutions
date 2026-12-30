@@ -1,24 +1,34 @@
 class Solution {
 public:
-    int helper(vector<vector<int>>&matrix,int m,int n,int i,int j,int mini,vector<vector<int>>&dp){
-        if(j<0||j>=n){
-            return 1e9;
-        }
-        if(i==m-1){
-            return matrix[i][j];
-        }
-        if(dp[i][j]!=1e9){
-            return dp[i][j];
-        }
-        return dp[i][j]=matrix[i][j]+min({helper(matrix,m,n,i+1,j-1,mini,dp),helper(matrix,m,n,i+1,j,mini,dp),helper(matrix,m,n,i+1,j+1,mini,dp)});
-    }
     int minFallingPathSum(vector<vector<int>>& matrix) {
         int m=matrix.size();
         int n=matrix[0].size();
         vector<vector<int>>dp(m,vector<int>(n,1e9));
         int mini=INT_MAX;
+        for(int i=m-1;i>=0;i--){
+           for(int j=n-1;j>=0;j--){
+            int left=1e9;
+            int right=1e9;
+            int down=1e9;
+            if(i==m-1){
+                dp[i][j]=matrix[i][j];
+            }
+            else{
+                if(j-1>=0&&i+1<m){
+                  left=dp[i+1][j-1];
+                }
+                if(j+1<n&&i+1<m){
+                  right=dp[i+1][j+1];
+                }
+                if(i+1<m){
+                    down=dp[i+1][j];
+                }
+                dp[i][j]=matrix[i][j]+min({left,right,down});
+            }
+           }
+        }
         for(int i=0;i<m;i++){
-            mini=min(mini,helper(matrix,m,n,0,i,mini,dp));
+            mini=min(mini,dp[0][i]);
         }
         return mini;
     }
