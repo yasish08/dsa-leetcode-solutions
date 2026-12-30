@@ -3,7 +3,8 @@ public:
     int minFallingPathSum(vector<vector<int>>& matrix) {
         int m=matrix.size();
         int n=matrix[0].size();
-        vector<vector<int>>dp(m,vector<int>(n,1e9));
+        vector<int>curr(n,1e9);
+        vector<int>next(n,1e9);
         int mini=INT_MAX;
         for(int i=m-1;i>=0;i--){
            for(int j=n-1;j>=0;j--){
@@ -11,24 +12,25 @@ public:
             int right=1e9;
             int down=1e9;
             if(i==m-1){
-                dp[i][j]=matrix[i][j];
+                curr[j]=matrix[i][j];
             }
             else{
-                if(j-1>=0&&i+1<m){
-                  left=dp[i+1][j-1];
+                if(j-1>=0){
+                  left=next[j-1];
                 }
-                if(j+1<n&&i+1<m){
-                  right=dp[i+1][j+1];
+                if(j+1<n){
+                    right=next[j+1];
                 }
                 if(i+1<m){
-                    down=dp[i+1][j];
+                    down=next[j];
                 }
-                dp[i][j]=matrix[i][j]+min({left,right,down});
+                curr[j]=matrix[i][j]+min({left,right,down});
             }
            }
+           next=curr;
         }
         for(int i=0;i<m;i++){
-            mini=min(mini,dp[0][i]);
+            mini=min(mini,curr[i]);
         }
         return mini;
     }
