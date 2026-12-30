@@ -1,14 +1,13 @@
 class Solution {
 public:
     int largestRectangleArea(vector<int>& heights) {
-        stack<int> st;
-        int maxi=0;
-        int n=heights.size();
-        for(int i=0;i<=n;i++){
-             while(!st.empty()&&(i==n||heights[st.top()]>=heights[i])){
+        stack<int>st;
+        int maxi=INT_MIN;
+        for(int i=0;i<=heights.size();i++){
+            while(!st.empty()&&(i==heights.size()||heights[st.top()]>heights[i])){
                 int height=heights[st.top()];
                 st.pop();
-                int width;
+                int width=0;
                 if(st.empty()){
                     width=i;
                 }
@@ -16,8 +15,8 @@ public:
                     width=i-st.top()-1;
                 }
                 maxi=max(maxi,height*width);
-             }
-             st.push(i);
+            }
+            st.push(i);
         }
         return maxi;
     }
