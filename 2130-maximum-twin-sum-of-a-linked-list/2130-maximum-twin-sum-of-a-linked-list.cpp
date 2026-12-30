@@ -11,30 +11,30 @@
 class Solution {
 public:
     int pairSum(ListNode* head) {
-        ListNode*fast=head;
-        ListNode*slow=head;
-        while(fast!=NULL&&fast->next!=NULL){
-            slow=slow->next;
-            fast=fast->next->next;
-        }
-        ListNode*curr=slow;
-        ListNode* next;
-        ListNode*prev=NULL;
-        while(curr!=NULL){
-            next=curr->next;
-            curr->next=prev;
-            prev=curr;
-            curr=next;
-        }
-        ListNode*a=head;
-        ListNode*b=prev;
         int maxi=0;
-        while(b!=NULL){
-            int sum=a->val+b->val;
-            maxi=max(maxi,sum);
-            a=a->next;
-            b=b->next;
-        }
-        return maxi;
+       ListNode*fast=head;
+       ListNode* slow=head;
+       while(fast->next!=NULL&&fast->next->next!=NULL){
+          fast=fast->next->next;
+          slow=slow->next;
+       }
+       ListNode*curr=slow->next;
+       slow->next=NULL;
+       ListNode*prev=NULL;
+       ListNode*next;
+       while(curr){
+        next=curr->next;
+        curr->next=prev;
+        prev=curr;
+        curr=next;
+       }
+       ListNode*a=head;
+       ListNode*b=prev;
+       while(a!=NULL&&b!=NULL){
+        maxi=max(maxi,a->val+b->val);
+        a=a->next;
+        b=b->next;
+       }
+       return maxi;
     }
 };
