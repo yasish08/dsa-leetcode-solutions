@@ -1,6 +1,6 @@
 class Solution {
 public:
-    int helper(vector<vector<int>>& grid,int &mini,int i,int j,int m,int n,vector<vector<int>>&dp){
+    int helper(vector<vector<int>>& grid,int mini,int i,int j,int m,int n,vector<vector<int>>&dp){
        if(i>m-1||j>n-1){
         return 1e9;
        }
