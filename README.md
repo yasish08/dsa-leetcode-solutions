@@ -198,6 +198,7 @@ If you are also practicing DSA or preparing for interviews, feel free to explore
 | [0485-max-consecutive-ones](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0485-max-consecutive-ones) |
 | [0494-target-sum](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0494-target-sum) |
 | [0496-next-greater-element-i](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0496-next-greater-element-i) |
+| [0518-coin-change-ii](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0518-coin-change-ii) |
 | [0523-continuous-subarray-sum](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0523-continuous-subarray-sum) |
 | [0525-contiguous-array](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0525-contiguous-array) |
 | [0542-01-matrix](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0542-01-matrix) |
@@ -351,6 +352,7 @@ If you are also practicing DSA or preparing for interviews, feel free to explore
 | [0392-is-subsequence](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0392-is-subsequence) |
 | [0416-partition-equal-subset-sum](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0416-partition-equal-subset-sum) |
 | [0494-target-sum](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0494-target-sum) |
+| [0518-coin-change-ii](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0518-coin-change-ii) |
 | [0542-01-matrix](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0542-01-matrix) |
 | [0647-palindromic-substrings](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0647-palindromic-substrings) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0787-cheapest-flights-within-k-stops) |
@@ -1109,6 +1111,7 @@ If you are also practicing DSA or preparing for interviews, feel free to explore
 | [0322-coin-change](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0322-coin-change) |
 | [0416-partition-equal-subset-sum](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0416-partition-equal-subset-sum) |
 | [0494-target-sum](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0494-target-sum) |
+| [0518-coin-change-ii](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0518-coin-change-ii) |
 ## 0-1 Knapsack
 |  |
 | ------- |
@@ -1126,4 +1129,5 @@ If you are also practicing DSA or preparing for interviews, feel free to explore
 |  |
 | ------- |
 | [0322-coin-change](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0322-coin-change) |
+| [0518-coin-change-ii](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0518-coin-change-ii) |
 <!---LeetCode Topics End-->
