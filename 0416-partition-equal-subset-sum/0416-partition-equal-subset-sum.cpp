@@ -7,12 +7,12 @@ public:
         if(i==nums.size()){
             return false;
         }
+        if(dp[i][target]!=-1){
+            return dp[i][target];
+        }
         int pick=0;
         if(target>=nums[i]){
             pick=helper(nums,target-nums[i],i+1,dp);
-        }
-        if(dp[i][target]!=-1){
-            return dp[i][target];
         }
         int notpick=helper(nums,target,i+1,dp);
         return dp[i][target]=pick||notpick;
