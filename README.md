@@ -862,6 +862,7 @@ If you are also practicing DSA or preparing for interviews, feel free to explore
 | [0046-permutations](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0046-permutations) |
 | [0047-permutations-ii](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0047-permutations-ii) |
 | [0051-n-queens](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0051-n-queens) |
+| [0077-combinations](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0077-combinations) |
 | [0078-subsets](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0090-subsets-ii) |
 | [0093-restore-ip-addresses](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0093-restore-ip-addresses) |
