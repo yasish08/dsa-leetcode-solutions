@@ -287,6 +287,7 @@ If you are also practicing DSA or preparing for interviews, feel free to explore
 | [0032-longest-valid-parentheses](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0032-longest-valid-parentheses) |
 | [0049-group-anagrams](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0049-group-anagrams) |
 | [0071-simplify-path](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0071-simplify-path) |
+| [0072-edit-distance](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0072-edit-distance) |
 | [0076-minimum-window-substring](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0076-minimum-window-substring) |
 | [0093-restore-ip-addresses](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0093-restore-ip-addresses) |
 | [0125-valid-palindrome](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0125-valid-palindrome) |
@@ -346,6 +347,7 @@ If you are also practicing DSA or preparing for interviews, feel free to explore
 | [0063-unique-paths-ii](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0064-minimum-path-sum) |
 | [0070-climbing-stairs](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0070-climbing-stairs) |
+| [0072-edit-distance](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0072-edit-distance) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/yasish08/dsa-leetcode-solutions/tree/master/0124-binary-tree-maximum-path-sum) |
